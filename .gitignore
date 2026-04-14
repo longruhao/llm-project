@@ -1,0 +1,155 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.llm_project/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Weights and Models (大模型权重文件通常很大)
+weights/
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.model
+checkpoints/
+saved_models/
+save_model/
+model_cache/
+.cache/
+huggingface/
+hub/
+
+# Pre-trained models (预训练模型 - 可从官方下载)
+*/预训练模型/
+*/bert-base-chinese/
+*/chatglm2-6b-int4/
+
+# Large data files (大型数据文件)
+code/*/other_data/
+other_data/
+
+# Data files (大型数据文件和pickle文件)
+*.pkl
+*.pickle
+data/*.jsonl
+data/*.json
+!data/*.md
+!data/README.md
+!data/verbalizer.txt
+!data/prompt.txt
+*.csv
+*.xlsx
+*.xls
+*.parquet
+
+# Logs
+*.log
+logs/
+tensorboard/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Documentation build
+site/
+_build/
+*.pdf
+*.html
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# LangChain cache
+.langchain/
+
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# Secrets and credentials
+credentials.json
+service-account.json
+*.pem
+*.key
+secrets/
+config/secrets.yml
+
+# CUDA cache
+cuda_cache/
+
+# WandB (如果使用)
+wandb/
+
+# Specific to this project - 保留必要的配置和词表文件
+!*/vocab/vocab.txt
+!*/vocab/vocab2.txt
+!*/gpt2/config.json
+!*/gpt2/generation_config.json
+!*/gpt2/tokenizer.json
+!*/gpt2/vocab.json
+!*/gpt2/merges.txt
+!templates/*.html
+!*/config/*.json
